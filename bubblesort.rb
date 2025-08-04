@@ -1,0 +1,19 @@
+def bubble_sort(arr)
+  n = arr.length
+  loop do
+    swapped = false
+    (n - 1).times do |i|
+      if arr[i] > arr[i + 1]
+        arr[i], arr[i + 1] = arr[i + 1], arr[i]
+        swapped = true
+      end
+    end
+    break if not swapped
+  end
+  arr
+end
+
+arr = [64, 34, 25, 12, 22, 11, 90]
+puts "Original array: #{arr}"
+sorted_arr = bubble_sort(arr)
+puts "Sorted array: #{sorted_arr}"
